@@ -1,0 +1,11 @@
+/* src/index.css */
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* Custom theme override for that Black & Blue 'Cyber' look */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --primary: #007bff; /* Deep Blue */
+  --primary-content: #ffffff;
+}
